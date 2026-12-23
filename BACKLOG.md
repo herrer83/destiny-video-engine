@@ -35,7 +35,7 @@
 - [ ] [Kalachnikov | Cas] Khabib vs Johnson (UFC 205) — Le round où les stats de frappe ne disent plus rien
 - [ ] [Cylindrée | Cas] Jon Jones vs Alexander Gustafsson I — Le mismatch qui a cassé le modèle
 - [ ] [Kalachnikov | Cas] Israel Adesanya vs Alex Pereira (UFC 287) — Le piège tendu après 3 défaites
-- [ ] [Glock | Thèse] Tony Ferguson (prime) — Pourquoi le volume fausse les juges et le live
+- [ ] [Glock | Thèse] Tony Ferguson (prime) — Pourquoi le volume fausse les juges et le live ?
 - [ ] [Kalachnikov | Cas] Francis Ngannou vs Stipe Miocic I — Le mythe du puncheur sans cardio face au marché
 - [ ] [Cylindrée | Cas] Islam Makhachev vs Alexander Volkanovski I — Le 5e round qui invalide la lecture binaire
 - [ ] [Kalachnikov | Thèse] Conor McGregor (145 lb) — Comment l'anticipation a gonflé la valeur des adversaires tardifs
