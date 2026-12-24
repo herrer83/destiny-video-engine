@@ -1,6 +1,9 @@
-# Rendered video outputs (heavy binaries kept local / Drive)
+# Rendered video outputs & heavy raw media (kept local / Drive)
 videos/*/render/*.mp4
 videos/*/render/*.mov
 videos/*/render/*.wav
+videos/*/raw_assets/
+videos/*/audio/*.mp3
+videos/*/audio/*.wav
 *.pyc
 __pycache__/
