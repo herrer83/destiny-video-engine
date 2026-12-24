@@ -18,10 +18,10 @@ Minimalist editorial poster, 9:16 vertical, solid deep crimson red background (#
 
 ## Plan 02 (`00:05 – 00:11`) — `archive_bichromie`
 - **Phrase repère** : *« Son bilan avant le choc : quatre finitions d’affilée au premier round, dont Overeem en 1 minute 42. »*
-- **Rôle visuel** : Archive stylisée du KO éclair au 1er round (bien filtrer au tri : rendu strictement 2D halftone, zéro rendu photoréaliste).
+- **Rôle visuel** : Archive stylisée d'un uppercut dévastateur (sujet unique isolé en 2D halftone).
 - **Prompt prêt à l'emploi** :
 ```text
-High-contrast duotone editorial frame, 9:16 vertical, deep crimson red (#C8161D) and pitch black (#0B0B0D) halftone treatment of an MMA fighter landing a sharp uppercut inside an octagon cage with referee stepping in, crisp inner geometric border kept strictly inside central 60% safe zone, analog documentary print texture, flat 2D composition, clean safe zones top 15% and bottom 25%, no text, no gradients.
+High-contrast duotone editorial frame, 9:16 vertical, deep crimson red (#C8161D) and pitch black (#0B0B0D) halftone woodcut print of a single heavyweight MMA striker throwing a sharp upward uppercut in profile, crisp black inner rectangular border centered in the middle third, analog documentary print texture, flat 2D composition, generous empty margins at top 15% and bottom 25%, no text, no gradients, no 3D.
 ```
 
 ---
@@ -31,17 +31,17 @@ High-contrast duotone editorial frame, 9:16 vertical, deep crimson red (#C8161D)
 - **Rôle visuel** : Rupture documentaire datée pour ancrer le précédent historique de 2010.
 - **Prompt prêt à l'emploi** :
 ```text
-Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal crisp black horizontal divider rules and a stark rectangular archival stamp frame centered in the middle third, leave clean empty space for text overlay, flat 2D print aesthetic, no neon, no 3D.
+Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal crisp black horizontal divider rules and a stark rectangular archival stamp frame centered in the middle third, generous empty margins at top 15% and bottom 25%, flat 2D print aesthetic, no text, no gradients, no neon, no 3D.
 ```
 
 ---
 
 ## Plan 04 (`00:16 – 00:22`) — `archive_bichromie`
 - **Phrase repère** : *« Face à Brock Lesnar, son cardio lâche au deuxième round : soumission à 2 minutes 19. »*
-- **Rôle visuel** : Inversion du rapport de force au sol au 2e round (bien filtrer au tri : rendu strictement 2D halftone, zéro rendu photoréaliste).
+- **Rôle visuel** : Épuisement au sol au 2e round (sujet unique isolé en 2D halftone).
 - **Prompt prêt à l'emploi** :
 ```text
-High-contrast duotone editorial frame, 9:16 vertical, deep crimson red (#C8161D) and pitch black (#0B0B0D) halftone treatment of two heavyweight grapplers locked in an arm-triangle submission on the octagon canvas viewed from a low brutalist angle, crisp inner geometric border kept strictly inside central 60% safe zone, analog documentary print texture, flat 2D composition, clean safe zones top 15% and bottom 25%, no text, no gradients.
+High-contrast duotone editorial frame, 9:16 vertical, deep crimson red (#C8161D) and pitch black (#0B0B0D) halftone woodcut print of an exhausted heavyweight MMA fighter down on the canvas inside an octagon corner, crisp black inner rectangular border centered in the middle third, analog documentary print texture, flat 2D composition, generous empty margins at top 15% and bottom 25%, no text, no gradients, no 3D.
 ```
 
 ---
@@ -51,7 +51,7 @@ High-contrast duotone editorial frame, 9:16 vertical, deep crimson red (#C8161D)
 - **Rôle visuel** : Rupture visuelle sur noir pur `#0B0B0D` — bascule vers l'analyse froide du marché.
 - **Prompt prêt à l'emploi** :
 ```text
-Minimalist vector map poster, 9:16 vertical, solid matte black background (#0B0B0D), simplified sharp geometric map of Las Vegas fight boulevard and an abstract octagon tactical grid in off-white and deep crimson red (#C8161D) highlight, subtle paper grain texture, clean empty margins top 15% and bottom 25%, flat graphic design, no text.
+Minimalist vector map poster, 9:16 vertical, solid matte black background (#0B0B0D), simplified sharp geometric map of Las Vegas fight boulevard and an abstract octagon tactical grid in off-white and deep crimson red (#C8161D) flat shapes, subtle paper grain texture, generous empty margins at top 15% and bottom 25%, flat graphic design, no text, no gradients, no neon, no 3D.
 ```
 
 ---
@@ -61,7 +61,7 @@ Minimalist vector map poster, 9:16 vertical, solid matte black background (#0B0B
 - **Rôle visuel** : Grille graphique à deux colonnes pour mettre en valeur le contraste `20 %` vs `42 %` au montage.
 - **Prompt prêt à l'emploi** :
 ```text
-Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal crisp black horizontal divider rules and a stark split two-column geometric comparison frame centered in the middle third, leave clean empty space for text overlay, flat 2D print aesthetic, no neon, no 3D.
+Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal crisp black horizontal divider rules and a stark split two-column geometric comparison frame centered in the middle third, generous empty margins at top 15% and bottom 25%, flat 2D print aesthetic, no text, no gradients, no neon, no 3D.
 ```
 
 ---
@@ -71,7 +71,7 @@ Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C81
 - **Rôle visuel** : Rupture noir mat `#0B0B0D` centrée sur Boston (lieu de l'UFC 220) et le contrôle géométrique des 5 rounds.
 - **Prompt prêt à l'emploi** :
 ```text
-Minimalist vector map poster, 9:16 vertical, solid matte black background (#0B0B0D), simplified sharp geometric map of downtown Boston arena district with an overlaid octagonal cage blueprint in off-white and deep crimson red (#C8161D) highlight, subtle paper grain texture, clean empty margins top 15% and bottom 25%, flat graphic design, no text.
+Minimalist vector map poster, 9:16 vertical, solid matte black background (#0B0B0D), simplified sharp geometric map of downtown Boston arena district with an overlaid octagonal cage schematic in off-white and deep crimson red (#C8161D) flat shapes, subtle paper grain texture, generous empty margins at top 15% and bottom 25%, flat graphic design, no text, no gradients, no neon, no 3D.
 ```
 
 ---
@@ -81,7 +81,7 @@ Minimalist vector map poster, 9:16 vertical, solid matte black background (#0B0B
 - **Rôle visuel** : Retour brutal au rouge carmin `#C8161D` — victoire froide du champion outsider.
 - **Prompt prêt à l'emploi** :
 ```text
-Minimalist editorial poster, 9:16 vertical, solid deep crimson red background (#C8161D) with subtle film grain, stark solid black silhouette of a victorious MMA champion standing with one arm raised and championship belt around waist, razor-sharp high contrast cutout, brutalist documentary propaganda style, generous negative space at top 15% and bottom 25%, no text, no neon, no 3D.
+Minimalist editorial poster, 9:16 vertical, solid deep crimson red background (#C8161D) with subtle film grain, stark solid black silhouette of a victorious MMA champion standing with one arm raised and championship belt around waist, razor-sharp high contrast cutout, brutalist documentary propaganda style, generous negative space at top 15% and bottom 25%, no text, no gradients, no neon, no 3D.
 ```
 
 ---
@@ -91,5 +91,5 @@ Minimalist editorial poster, 9:16 vertical, solid deep crimson red background (#
 - **Rôle visuel** : Cartouche éditorial final épuré pour l'identité Destiny et le lien en bio.
 - **Prompt prêt à l'emploi** :
 ```text
-Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal heavy black top-and-bottom rule bars framing a stark centered geometric seal outline in the middle third, leave clean empty space for text overlay, flat 2D print aesthetic, no neon, no 3D.
+Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal heavy black top-and-bottom rule bars framing a stark centered geometric seal outline in the middle third, generous empty margins at top 15% and bottom 25%, flat 2D print aesthetic, no text, no gradients, no neon, no 3D.
 ```

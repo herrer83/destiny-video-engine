@@ -68,7 +68,7 @@
 ---
 
 ## Sources & Chiffres vérifiés
-- **UFC 220 (20 janvier 2018)** — Francis Ngannou clos favori autour de `-175` à `-190` (`63,8 %` à `65,5 %` de probabilité implicite brute marge bookmaker incluse, soit `~61–62 %` hors marge ; BestFightOdds / Action Network) face au champion poids lourd Stipe Miocic (`+150` à `+165` selon les books).
+- **UFC 220 (20 janvier 2018)** — Francis Ngannou clos favori autour de `-175` à `-190` (`63,6 %` à `65,5 %` de probabilité implicite brute marge bookmaker incluse, soit `~61–62 %` hors marge ; BestFightOdds / Action Network) face au champion poids lourd Stipe Miocic (`+150` à `+165` selon les books).
 - **Série de Ngannou avant UFC 220** — 4 victoires consécutives au R1 (Bojan Mihajlović R1 1:34, Anthony Hamilton R1 1:57, Andrei Arlovski R1 1:32, Alistair Overeem KO R1 1:42 à l'UFC 218).
 - **UFC 220 Prop & Résultat** — `Fight goes to decision : Yes +500` (cote décimale `6,00`, probabilité implicite `16,7 %`). Résultat officiel : Miocic bat Ngannou par décision unanime (`50-44`, `50-44`, `50-44`), `6` takedowns réussis, `200` frappes totales contre `33`.
 - **UFC 116 (3 juillet 2010)** — Shane Carwin arrive invaincu à `12-0` (12 victoires au Round 1). Brock Lesnar survit au R1 et soumet Carwin par arm-triangle choke à `2:19` du Round 2.
