@@ -1,0 +1,777 @@
+[
+  {
+    "word": "À",
+    "start": 0.0,
+    "end": 0.14
+  },
+  {
+    "word": "l",
+    "start": 0.14,
+    "end": 0.24
+  },
+  {
+    "word": "'UFC",
+    "start": 0.24,
+    "end": 0.52
+  },
+  {
+    "word": "220,",
+    "start": 0.52,
+    "end": 0.94
+  },
+  {
+    "word": "Francis",
+    "start": 1.44,
+    "end": 1.72
+  },
+  {
+    "word": "Enghanou",
+    "start": 1.72,
+    "end": 2.26
+  },
+  {
+    "word": "ferme",
+    "start": 2.26,
+    "end": 2.66
+  },
+  {
+    "word": "favoris",
+    "start": 2.66,
+    "end": 3.22
+  },
+  {
+    "word": "à",
+    "start": 3.22,
+    "end": 3.32
+  },
+  {
+    "word": "64",
+    "start": 3.32,
+    "end": 3.94
+  },
+  {
+    "word": "%",
+    "start": 3.94,
+    "end": 4.52
+  },
+  {
+    "word": "face",
+    "start": 4.52,
+    "end": 4.74
+  },
+  {
+    "word": "au",
+    "start": 4.74,
+    "end": 4.92
+  },
+  {
+    "word": "champion",
+    "start": 4.92,
+    "end": 5.26
+  },
+  {
+    "word": "Stipe",
+    "start": 5.26,
+    "end": 5.68
+  },
+  {
+    "word": "Miochic.",
+    "start": 5.68,
+    "end": 6.26
+  },
+  {
+    "word": "Son",
+    "start": 6.64,
+    "end": 6.86
+  },
+  {
+    "word": "bilan",
+    "start": 6.86,
+    "end": 7.12
+  },
+  {
+    "word": "avant",
+    "start": 7.12,
+    "end": 7.28
+  },
+  {
+    "word": "le",
+    "start": 7.28,
+    "end": 7.42
+  },
+  {
+    "word": "choc,",
+    "start": 7.42,
+    "end": 7.68
+  },
+  {
+    "word": "4",
+    "start": 8.08,
+    "end": 8.28
+  },
+  {
+    "word": "finitions",
+    "start": 8.28,
+    "end": 8.84
+  },
+  {
+    "word": "d",
+    "start": 8.84,
+    "end": 9.0
+  },
+  {
+    "word": "'affilée",
+    "start": 9.0,
+    "end": 9.3
+  },
+  {
+    "word": "au",
+    "start": 9.3,
+    "end": 9.42
+  },
+  {
+    "word": "1er",
+    "start": 9.42,
+    "end": 9.76
+  },
+  {
+    "word": "round,",
+    "start": 9.76,
+    "end": 10.0
+  },
+  {
+    "word": "dont",
+    "start": 10.14,
+    "end": 10.32
+  },
+  {
+    "word": "Overeem",
+    "start": 10.32,
+    "end": 10.98
+  },
+  {
+    "word": "en",
+    "start": 10.98,
+    "end": 11.2
+  },
+  {
+    "word": "1",
+    "start": 11.2,
+    "end": 11.48
+  },
+  {
+    "word": "minute",
+    "start": 11.48,
+    "end": 11.72
+  },
+  {
+    "word": "42.",
+    "start": 11.72,
+    "end": 12.18
+  },
+  {
+    "word": "Le",
+    "start": 12.8,
+    "end": 12.94
+  },
+  {
+    "word": "marché",
+    "start": 12.94,
+    "end": 13.28
+  },
+  {
+    "word": "oublie",
+    "start": 13.28,
+    "end": 13.8
+  },
+  {
+    "word": "pourtant",
+    "start": 13.8,
+    "end": 14.14
+  },
+  {
+    "word": "l",
+    "start": 14.14,
+    "end": 14.32
+  },
+  {
+    "word": "'UFC",
+    "start": 14.32,
+    "end": 14.6
+  },
+  {
+    "word": "116.",
+    "start": 14.6,
+    "end": 15.24
+  },
+  {
+    "word": "Shane",
+    "start": 15.56,
+    "end": 15.78
+  },
+  {
+    "word": "Carwin",
+    "start": 15.78,
+    "end": 16.24
+  },
+  {
+    "word": "12",
+    "start": 16.24,
+    "end": 16.7
+  },
+  {
+    "word": "-0,",
+    "start": 16.7,
+    "end": 17.16
+  },
+  {
+    "word": "12",
+    "start": 17.42,
+    "end": 17.66
+  },
+  {
+    "word": "victoires",
+    "start": 17.66,
+    "end": 18.16
+  },
+  {
+    "word": "au",
+    "start": 18.16,
+    "end": 18.32
+  },
+  {
+    "word": "1er",
+    "start": 18.32,
+    "end": 18.62
+  },
+  {
+    "word": "round.",
+    "start": 18.62,
+    "end": 18.84
+  },
+  {
+    "word": "Face",
+    "start": 19.22,
+    "end": 19.34
+  },
+  {
+    "word": "à",
+    "start": 19.34,
+    "end": 19.52
+  },
+  {
+    "word": "Brock",
+    "start": 19.52,
+    "end": 19.72
+  },
+  {
+    "word": "Lesnar,",
+    "start": 19.72,
+    "end": 20.1
+  },
+  {
+    "word": "son",
+    "start": 20.46,
+    "end": 20.54
+  },
+  {
+    "word": "cardio",
+    "start": 20.54,
+    "end": 20.88
+  },
+  {
+    "word": "lâche",
+    "start": 20.88,
+    "end": 21.36
+  },
+  {
+    "word": "au",
+    "start": 21.36,
+    "end": 21.46
+  },
+  {
+    "word": "2e",
+    "start": 21.46,
+    "end": 21.76
+  },
+  {
+    "word": "round,",
+    "start": 21.76,
+    "end": 22.06
+  },
+  {
+    "word": "sous",
+    "start": 22.4,
+    "end": 22.54
+  },
+  {
+    "word": "mission",
+    "start": 22.54,
+    "end": 22.84
+  },
+  {
+    "word": "à",
+    "start": 22.84,
+    "end": 23.18
+  },
+  {
+    "word": "2",
+    "start": 23.18,
+    "end": 23.44
+  },
+  {
+    "word": "minutes",
+    "start": 23.44,
+    "end": 23.62
+  },
+  {
+    "word": "19.",
+    "start": 23.62,
+    "end": 24.02
+  },
+  {
+    "word": "Le",
+    "start": 24.64,
+    "end": 24.84
+  },
+  {
+    "word": "biais",
+    "start": 24.84,
+    "end": 25.18
+  },
+  {
+    "word": "est",
+    "start": 25.18,
+    "end": 25.36
+  },
+  {
+    "word": "mécanique.",
+    "start": 25.36,
+    "end": 26.0
+  },
+  {
+    "word": "Les",
+    "start": 26.0,
+    "end": 26.4
+  },
+  {
+    "word": "parieurs",
+    "start": 26.4,
+    "end": 26.8
+  },
+  {
+    "word": "surpayent",
+    "start": 26.8,
+    "end": 27.44
+  },
+  {
+    "word": "l",
+    "start": 27.44,
+    "end": 27.56
+  },
+  {
+    "word": "'image",
+    "start": 27.56,
+    "end": 27.7
+  },
+  {
+    "word": "du",
+    "start": 27.7,
+    "end": 27.92
+  },
+  {
+    "word": "chaos",
+    "start": 27.92,
+    "end": 28.1
+  },
+  {
+    "word": "rapide",
+    "start": 28.1,
+    "end": 28.64
+  },
+  {
+    "word": "et",
+    "start": 28.64,
+    "end": 28.88
+  },
+  {
+    "word": "sous",
+    "start": 28.88,
+    "end": 29.14
+  },
+  {
+    "word": "-estiment",
+    "start": 29.14,
+    "end": 29.6
+  },
+  {
+    "word": "l",
+    "start": 29.6,
+    "end": 29.72
+  },
+  {
+    "word": "'endurance.",
+    "start": 29.72,
+    "end": 30.04
+  },
+  {
+    "word": "Sur",
+    "start": 30.58,
+    "end": 30.78
+  },
+  {
+    "word": "523",
+    "start": 30.78,
+    "end": 31.46
+  },
+  {
+    "word": "combats",
+    "start": 31.46,
+    "end": 31.96
+  },
+  {
+    "word": "UFC",
+    "start": 31.96,
+    "end": 32.3
+  },
+  {
+    "word": "en",
+    "start": 32.3,
+    "end": 32.56
+  },
+  {
+    "word": "5",
+    "start": 32.56,
+    "end": 32.84
+  },
+  {
+    "word": "rounds,",
+    "start": 32.84,
+    "end": 33.14
+  },
+  {
+    "word": "seuls",
+    "start": 33.52,
+    "end": 33.72
+  },
+  {
+    "word": "20",
+    "start": 33.72,
+    "end": 34.06
+  },
+  {
+    "word": "%",
+    "start": 34.06,
+    "end": 34.48
+  },
+  {
+    "word": "finissent",
+    "start": 34.48,
+    "end": 34.86
+  },
+  {
+    "word": "au",
+    "start": 34.86,
+    "end": 34.98
+  },
+  {
+    "word": "1er.",
+    "start": 34.98,
+    "end": 35.36
+  },
+  {
+    "word": "42",
+    "start": 35.56,
+    "end": 36.1
+  },
+  {
+    "word": "%",
+    "start": 36.1,
+    "end": 36.62
+  },
+  {
+    "word": "vont",
+    "start": 36.62,
+    "end": 36.82
+  },
+  {
+    "word": "à",
+    "start": 36.82,
+    "end": 36.98
+  },
+  {
+    "word": "la",
+    "start": 36.98,
+    "end": 37.06
+  },
+  {
+    "word": "décision.",
+    "start": 37.06,
+    "end": 37.56
+  },
+  {
+    "word": "À",
+    "start": 38.04,
+    "end": 38.22
+  },
+  {
+    "word": "l",
+    "start": 38.22,
+    "end": 38.3
+  },
+  {
+    "word": "'UFC",
+    "start": 38.3,
+    "end": 38.56
+  },
+  {
+    "word": "220,",
+    "start": 38.56,
+    "end": 38.9
+  },
+  {
+    "word": "la",
+    "start": 39.3,
+    "end": 39.38
+  },
+  {
+    "word": "décision",
+    "start": 39.38,
+    "end": 39.84
+  },
+  {
+    "word": "payait",
+    "start": 39.84,
+    "end": 40.2
+  },
+  {
+    "word": "6",
+    "start": 40.2,
+    "end": 40.56
+  },
+  {
+    "word": ",00,",
+    "start": 40.56,
+    "end": 41.52
+  },
+  {
+    "word": "soit",
+    "start": 41.82,
+    "end": 42.0
+  },
+  {
+    "word": "16",
+    "start": 42.0,
+    "end": 42.38
+  },
+  {
+    "word": ",7",
+    "start": 42.38,
+    "end": 43.02
+  },
+  {
+    "word": "%",
+    "start": 43.02,
+    "end": 43.4
+  },
+  {
+    "word": "implicit.",
+    "start": 43.4,
+    "end": 43.78
+  },
+  {
+    "word": "Miochic",
+    "start": 44.32,
+    "end": 44.96
+  },
+  {
+    "word": "survit",
+    "start": 44.96,
+    "end": 45.46
+  },
+  {
+    "word": "au",
+    "start": 45.46,
+    "end": 45.56
+  },
+  {
+    "word": "1er",
+    "start": 45.56,
+    "end": 45.9
+  },
+  {
+    "word": "round,",
+    "start": 45.9,
+    "end": 46.14
+  },
+  {
+    "word": "place",
+    "start": 46.36,
+    "end": 46.48
+  },
+  {
+    "word": "6",
+    "start": 46.48,
+    "end": 46.86
+  },
+  {
+    "word": "takedowns",
+    "start": 46.86,
+    "end": 47.56
+  },
+  {
+    "word": "et",
+    "start": 47.56,
+    "end": 47.62
+  },
+  {
+    "word": "gagne",
+    "start": 47.62,
+    "end": 47.86
+  },
+  {
+    "word": "50",
+    "start": 47.86,
+    "end": 48.3
+  },
+  {
+    "word": "à",
+    "start": 48.3,
+    "end": 48.48
+  },
+  {
+    "word": "44.",
+    "start": 48.48,
+    "end": 48.94
+  },
+  {
+    "word": "100€",
+    "start": 49.44,
+    "end": 49.96
+  },
+  {
+    "word": "sur",
+    "start": 49.96,
+    "end": 50.14
+  },
+  {
+    "word": "les",
+    "start": 50.14,
+    "end": 50.32
+  },
+  {
+    "word": "juges",
+    "start": 50.32,
+    "end": 50.64
+  },
+  {
+    "word": "rapportait",
+    "start": 50.64,
+    "end": 51.14
+  },
+  {
+    "word": "600€.",
+    "start": 51.14,
+    "end": 51.96
+  },
+  {
+    "word": "Le",
+    "start": 52.32,
+    "end": 52.48
+  },
+  {
+    "word": "public",
+    "start": 52.48,
+    "end": 52.74
+  },
+  {
+    "word": "paie",
+    "start": 52.74,
+    "end": 53.16
+  },
+  {
+    "word": "toujours",
+    "start": 53.16,
+    "end": 53.56
+  },
+  {
+    "word": "pour",
+    "start": 53.56,
+    "end": 53.88
+  },
+  {
+    "word": "le",
+    "start": 53.88,
+    "end": 54.02
+  },
+  {
+    "word": "frisson",
+    "start": 54.02,
+    "end": 54.42
+  },
+  {
+    "word": "du",
+    "start": 54.42,
+    "end": 54.6
+  },
+  {
+    "word": "1er",
+    "start": 54.6,
+    "end": 54.96
+  },
+  {
+    "word": "round.",
+    "start": 54.96,
+    "end": 55.2
+  },
+  {
+    "word": "Donnez",
+    "start": 55.2,
+    "end": 55.94
+  },
+  {
+    "word": "et",
+    "start": 55.94,
+    "end": 56.14
+  },
+  {
+    "word": "grilles",
+    "start": 56.14,
+    "end": 56.4
+  },
+  {
+    "word": "d",
+    "start": 56.4,
+    "end": 56.48
+  },
+  {
+    "word": "'analyse",
+    "start": 56.48,
+    "end": 56.86
+  },
+  {
+    "word": "sur",
+    "start": 56.86,
+    "end": 56.98
+  },
+  {
+    "word": "Destiny,",
+    "start": 56.98,
+    "end": 57.4
+  },
+  {
+    "word": "lien",
+    "start": 57.72,
+    "end": 57.9
+  },
+  {
+    "word": "en",
+    "start": 57.9,
+    "end": 58.1
+  },
+  {
+    "word": "bio.",
+    "start": 58.1,
+    "end": 58.24
+  }
+]
