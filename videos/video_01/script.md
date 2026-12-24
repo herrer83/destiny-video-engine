@@ -1,7 +1,7 @@
 # Vidéo 01 — Script & Overlays
 
 - **Sujet (Backlog #1)** : MMA : Pourquoi les cotes surcotent les finisseurs du 1er round
-- **Format** : Kalachnikov (55–65 sec | ~130–160 mots)
+- **Format** : Kalachnikov (55–65 sec | ~130–160 mots) — Calé sur le template visuel de référence *Kalachnikov* (`#C8161D` / `#0B0B0D`, micro-cuts 1,5–3,5 s, titrage géant noir en fond, compteurs défilants, cartouches d'archive blancs, tampon incliné, rupture fond noir).
 - **Durée cible** : 58 secondes
 - **Nombre de mots (voix off)** : 142 mots
 - **Ton** : Posé, analytique, froid, factuel. Zéro hystérie, zéro intro superflue.
@@ -14,8 +14,9 @@
 > **Voix off :**
 > À l’UFC 220, Francis Ngannou ferme favori à 64 % face au champion Stipe Miocic.
 
-- **Overlay (Zone centrale)** :
-  - `UFC 220` · `NGANNOU 64 %` · `vs MIOCIC`
+- **Séquence visuelle & Overlays (Zone `320–1120 px`)** :
+  - `[00:00.0–00:02.0]` Titre géant noir `UFC 220` + silhouette combattant
+  - `[00:02.0–00:05.0]` Compteur défilant `0 % → 64 %` · étiquette blanche `NGANNOU FAVORI vs MIOCIC (CHAMPION)`
 
 ---
 
@@ -25,10 +26,13 @@
 > Le marché oublie pourtant l’UFC 116 : Shane Carwin, 12-0, douze victoires au premier round.
 > Face à Brock Lesnar, son cardio lâche au deuxième round : soumission à 2 minutes 19.
 
-- **Overlays (Zone centrale)** :
-  - `[00:05–00:11]` `4x FINITIONS R1` · `OVEREEM : 1:42`
-  - `[00:11–00:16]` `UFC 116 · 2010` · `SHANE CARWIN` · `12-0 (12x R1)`
-  - `[00:16–00:22]` `ROUND 2 — 2:19` · `SOUMISSION`
+- **Séquence visuelle & Overlays (Zone `320–1120 px`)** :
+  - `[00:05.0–00:08.0]` Titre noir `4x R1` + icône poing/gant + étiquette `MIHAJLOVIĆ · HAMILTON · ARLOVSKI`
+  - `[00:08.0–00:11.0]` Cadre archive bichromie + étiquette blanche `OVEREEM KO · 1:42`
+  - `[00:11.0–00:13.5]` Date géante noire `2010` + cible carte `LAS VEGAS · UFC 116`
+  - `[00:13.5–00:16.0]` Titre géant barré `INVAINCU` + étiquette `SHANE CARWIN · 12-0 (12x R1)`
+  - `[00:16.0–00:19.0]` Titre noir `ROUND 2` + tampon incliné `CARDIO VIDE`
+  - `[00:19.0–00:22.0]` Cadre archive bichromie + cartouche blanc `BROCK LESNAR · SOUMISSION 2:19`
 
 ---
 
@@ -39,9 +43,11 @@
 > Sur 523 combats UFC en cinq rounds, seuls 20 % finissent au premier.
 > 42 % vont à la décision.
 
-- **Overlays (Zone centrale)** :
-  - `[00:22–00:28]` `BIAIS DE RÉCENCE` · `HIGHLIGHT ≠ COTE`
-  - `[00:28–00:36]` `523 COMBATS (5 ROUNDS)` · `20 % R1` vs `42 % DÉCISION`
+- **Séquence visuelle & Overlays (Zone `320–1120 px`)** :
+  - `[00:22.0–00:24.0]` **Rupture fond noir `#0B0B0D`** · texte blanc géant `LE BIAIS ?`
+  - `[00:24.0–00:28.0]` Schéma éclaté à étiquettes blanches (`HYPE KO R1` · `CARDIO R2+` · `LUTTE`) + `HIGHLIGHT ≠ COTE`
+  - `[00:28.0–00:32.5]` Chiffre géant noir `523` + compteur `20 %` · étiquette `FINITIONS R1 (5 ROUNDS)`
+  - `[00:32.5–00:36.0]` Chiffre géant noir `42 %` · étiquette `VICTOIRES AUX JUGES`
 
 ---
 
@@ -51,9 +57,10 @@
 > Miocic survit au premier round, place 6 takedowns et gagne 50-44.
 > 100 € sur les juges rapportaient 600 €.
 
-- **Overlays (Zone centrale)** :
-  - `[00:36–00:45.5]` `DÉCISION @ 6,00 (16,7 %)` · `6 TAKEDOWNS · 50-44`
-  - `[00:45.5–00:49.5]` `100 € → 600 €` · `+500 € NET`
+- **Séquence visuelle & Overlays (Zone `320–1120 px`)** :
+  - `[00:36.0–00:40.0]` Carte vectorielle `BOSTON` + cible rouge + `DÉCISION @ 6,00` · `16,7 % IMPLICITE`
+  - `[00:40.0–00:45.5]` Fiche encadrée blanche `UFC 220 — 20 JAN 2018` · `6 TAKEDOWNS · 200-33 FRAPPES · 50-44`
+  - `[00:45.5–00:49.5]` Compteur rapide `100 € → 600 €` + tampon incliné `500 € NET`
 
 ---
 
@@ -62,8 +69,9 @@
 > Le public paie toujours pour le frisson du premier round.
 > Données et grilles d’analyse sur Destiny, lien en bio.
 
-- **Overlay (Zone centrale)** :
-  - `DESTINY` · `DONNÉES & GRILLES` · `LIEN EN BIO`
+- **Séquence visuelle & Overlays (Zone `320–1120 px`)** :
+  - `[00:49.5–00:53.5]` Titre géant noir `SURCOTÉ` + tampon `FINISSEUR R1`
+  - `[00:53.5–00:58.0]` Cartouche final **`DESTINY`** · `DONNÉES & GRILLES` · `LIEN EN BIO`
 
 ---
 
