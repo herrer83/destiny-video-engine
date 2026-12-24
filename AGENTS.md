@@ -1,6 +1,6 @@
 # AGENTS.md — Directives de Review Destiny Video Engine
 
-Ce dépôt contient un moteur éditorial de production de Shorts sportifs (**MMA, Football, Boxe**) pour **Destiny**, et non du code applicatif classique.
+Ce dépôt contient un moteur éditorial et vidéo de production de Shorts sportifs (**MMA, Football, Boxe**) pour **Destiny**, incluant le moteur Python partagé `engine/`.
 
 **Langue de review :** réponds systématiquement en **français**, de façon concise, factuelle et structurée. N'applique pas de critères logiciels hors-sujet (OWASP, SOLID, Clean Code) aux fichiers Markdown éditoriaux.
 
@@ -9,7 +9,8 @@ Ce dépôt contient un moteur éditorial de production de Shorts sportifs (**MMA
 ## Checklist obligatoire pour toute PR vidéo (`videos/video_XX/`)
 
 ### 1. Structure des livrables
-- [ ] Le dossier `videos/video_XX/` contient bien les 3 fichiers requis : `script.md`, `prompts.md` et `montage_plan.md`.
+- [ ] Le dossier `videos/video_XX/` contient : `script.md`, `prompts.md`, `montage_plan.md` (et `build_video.py` + `assets/` + `audio/words.json` lors de la passe de rendu).
+- [ ] Les binaires lourds (`*.mp4`, `*.mp3`, `raw_assets/`) restent exclus via `.gitignore`.
 
 ### 2. Narration (`NARRATION_RULES.md` & `BACKLOG.md`)
 - [ ] **Ton** : voix posée, analytique, froide, factuelle. Zéro hystérie, zéro intro type *"Aujourd'hui on va parler de..."*.
@@ -21,16 +22,16 @@ Ce dépôt contient un moteur éditorial de production de Shorts sportifs (**MMA
 - [ ] **Exactitude des chiffres** : aucun chiffre inventé (`[N/C]` si non vérifiable). Vérifier la cohérence mathématique entre cotes décimales/US, probabilités implicites et gains annoncés.
 - [ ] **CTA** : réservé à la chute analytique (*Destiny / lien en bio*), sans pitch agressif.
 
-### 3. Visuels (`VISUAL_RULES.md`)
-- [ ] **Format** : `9:16` (`1080×1920`).
-- [ ] **Palette stricte** : rouge carmin profond (`#C8161D` à `#9E0E14`) et noir mat (`#0B0B0D`), zéro néon, zéro dégradé, zéro 3D glossy, zéro scène 3D multi-personnages.
-- [ ] **Safe zones** : **15 % haut** (`0–288 px`) et **25 % bas** (`1440–1920 px`) explicitement dégagés dans les prompts et le montage.
-- [ ] **PLAN_TYPE** : utilisation exclusive des 4 templates (`silhouette`, `carte_zone`, `archive_bichromie`, `tampon_date`) fidèles à `VISUAL_RULES.md`.
+### 3. Visuels & Standard *Kalachnikov* (`VISUAL_RULES.md`)
+- [ ] **Format** : `9:16` (`1080×1920`, `30 fps`).
+- [ ] **Palette stricte** : rouge carmin (`#C8161D` / `#C4151C`) et noir mat (`#0B0B0D` / `#000000` sur l'outro logo), zéro néon, zéro dégradé, zéro 3D glossy.
+- [ ] **Safe zones** : **15 % haut** (`0–288 px`) et **25 % bas** (`1440–1920 px`) strictement dégagés. Titres/archives dans `300–1160 px`, sous-titres cinétiques dans `1220–1390 px`.
+- [ ] **Rythme *Kalachnikov*** : `16–20` micro-cuts rythmés (`1,5–4,5 s` par cut), titres géants noirs `Anton` derrière les détourages `rembg`, archives en bichromie rouge/noir encadrées, compteurs défilants, tampons inclinés (`-8°`), rupture `#0B0B0D` sur le biais, et outro `draw_destiny_endcard()` avec [destiny_logo.png](assets/branding/destiny_logo.png).
+- [ ] **Sous-titres cinétiques** : générés via `engine.kalachnikov.draw_kinetic_subtitles` (`62 px` Anton, blocs 2–3 mots, mot actif inversé blanc/noir, synchronisés sur `words.json`).
 
-### 4. Plan de montage (`montage_plan.md`)
-- [ ] Alignement exact des phrases repères avec `script.md` et cohérence de la durée cumulée.
-- [ ] Overlays placés dans la zone centrale utile (`288–1440 px`).
-- [ ] Mouvements limités aux keyframes simples : zoom lent (`100% -> 106%`), slide latéral sec ou mask reveal.
+### 4. Moteur Python (`engine/` & `build_video.py`)
+- [ ] Réutilisation des composants `engine.kalachnikov` et `engine.prepare_assets` (pas de duplication de helpers de rendu dans `videos/video_XX/build_video.py`).
+- [ ] Cohérence exacte des timecodes de cuts avec `audio/words.json`.
 
 ### 5. Backlog (`BACKLOG.md`)
 - [ ] Vérifier qu'aucune autre entrée du backlog n'a été altérée par erreur et que `[x]` n'est coché que pour le sujet validé de la PR.
