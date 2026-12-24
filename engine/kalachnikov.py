@@ -39,7 +39,15 @@ def font_anton(size: int) -> ImageFont.FreeTypeFont:
 
 
 def font_sans(size: int) -> ImageFont.FreeTypeFont:
-    return ImageFont.truetype(str(FONT_SANS), size)
+    for candidate in (
+        FONT_SANS,
+        Path("/System/Library/Fonts/Supplemental/Arial Bold.ttf"),
+        Path("/Library/Fonts/Arial Bold.ttf"),
+        FONT_ANTON,
+    ):
+        if candidate.exists():
+            return ImageFont.truetype(str(candidate), size)
+    return ImageFont.load_default()
 
 
 def load_rgb_asset(path: Path) -> Image.Image:

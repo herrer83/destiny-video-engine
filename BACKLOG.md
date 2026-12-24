@@ -5,7 +5,7 @@
 
 ## Les 10 premiers sujets
 1. [x] [Kalachnikov] MMA : Pourquoi les cotes surcotent les finisseurs du 1er round
-2. [ ] [Kalachnikov] Foot : Le piège du score trompeur (gagner 3-0 avec 0,9 xG)
+2. [x] [Kalachnikov] Foot : Le piège du score trompeur (gagner 3-0 avec 0,9 xG)
 3. [ ] [Cylindrée] MMA : Le Calf Kick, comment un coup 10 cm plus bas a détruit la boxe à l'UFC
 4. [ ] [Kalachnikov] Marché : Pourquoi miser sur le favori à 1,20 est presque toujours une erreur mathématique
 5. [ ] [Glock] Foot : xG, xGOT, PPDA, Field Tilt — Les métriques que les pros regardent vraiment
