@@ -18,10 +18,10 @@ Minimalist editorial poster, 9:16 vertical, solid deep crimson red background (#
 
 ## Plan 02 (`00:05 – 00:11`) — `archive_bichromie`
 - **Phrase repère** : *« Son bilan avant le choc : quatre finitions d’affilée au premier round, dont Overeem en 1 minute 42. »*
-- **Rôle visuel** : Archive stylisée du KO éclair au 1er round.
+- **Rôle visuel** : Archive stylisée du KO éclair au 1er round (bien filtrer au tri : rendu strictement 2D halftone, zéro rendu photoréaliste).
 - **Prompt prêt à l'emploi** :
 ```text
-High-contrast duotone editorial frame, 9:16 vertical, deep crimson red (#C8161D) and pitch black (#0B0B0D) halftone treatment of an MMA fighter landing a sharp uppercut inside an octagon cage with referee stepping in, bold crisp geometric border, analog documentary print texture, flat 2D composition, clean safe zones top and bottom, no text, no gradients.
+High-contrast duotone editorial frame, 9:16 vertical, deep crimson red (#C8161D) and pitch black (#0B0B0D) halftone treatment of an MMA fighter landing a sharp uppercut inside an octagon cage with referee stepping in, crisp inner geometric border kept strictly inside central 60% safe zone, analog documentary print texture, flat 2D composition, clean safe zones top 15% and bottom 25%, no text, no gradients.
 ```
 
 ---
@@ -31,17 +31,17 @@ High-contrast duotone editorial frame, 9:16 vertical, deep crimson red (#C8161D)
 - **Rôle visuel** : Rupture documentaire datée pour ancrer le précédent historique de 2010.
 - **Prompt prêt à l'emploi** :
 ```text
-Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal crisp black horizontal divider rules and stark geometric stamp frame centered in the middle third, leave clean empty space for text overlay, flat 2D print aesthetic, no neon, no 3D.
+Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal crisp black horizontal divider rules and a stark rectangular archival stamp frame centered in the middle third, leave clean empty space for text overlay, flat 2D print aesthetic, no neon, no 3D.
 ```
 
 ---
 
 ## Plan 04 (`00:16 – 00:22`) — `archive_bichromie`
 - **Phrase repère** : *« Face à Brock Lesnar, son cardio lâche au deuxième round : soumission à 2 minutes 19. »*
-- **Rôle visuel** : Inversion du rapport de force au sol au 2e round.
+- **Rôle visuel** : Inversion du rapport de force au sol au 2e round (bien filtrer au tri : rendu strictement 2D halftone, zéro rendu photoréaliste).
 - **Prompt prêt à l'emploi** :
 ```text
-High-contrast duotone editorial frame, 9:16 vertical, deep crimson red (#C8161D) and pitch black (#0B0B0D) halftone treatment of two heavyweight grapplers locked in an arm-triangle submission on the octagon canvas viewed from a low brutalist angle, bold crisp geometric border, analog documentary print texture, flat 2D composition, clean safe zones top and bottom, no text, no gradients.
+High-contrast duotone editorial frame, 9:16 vertical, deep crimson red (#C8161D) and pitch black (#0B0B0D) halftone treatment of two heavyweight grapplers locked in an arm-triangle submission on the octagon canvas viewed from a low brutalist angle, crisp inner geometric border kept strictly inside central 60% safe zone, analog documentary print texture, flat 2D composition, clean safe zones top 15% and bottom 25%, no text, no gradients.
 ```
 
 ---
@@ -57,16 +57,16 @@ Minimalist vector map poster, 9:16 vertical, solid matte black background (#0B0B
 ---
 
 ## Plan 06 (`00:28 – 00:36`) — `tampon_date`
-- **Phrase repère** : *« Sur 5 347 combats UFC, seuls 20 % des chocs en cinq rounds finissent au premier. 42 % vont à la décision. »*
-- **Rôle visuel** : Support graphique épuré pour mettre en valeur le contraste `20 %` vs `42 %` au montage.
+- **Phrase repère** : *« Sur 523 combats UFC en cinq rounds, seuls 20 % finissent au premier. 42 % vont à la décision. »*
+- **Rôle visuel** : Grille graphique à deux colonnes pour mettre en valeur le contraste `20 %` vs `42 %` au montage.
 - **Prompt prêt à l'emploi** :
 ```text
-Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal crisp black horizontal divider rules and stark geometric stamp frame centered in the middle third, leave clean empty space for text overlay, flat 2D print aesthetic, no neon, no 3D.
+Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal crisp black horizontal divider rules and a stark split two-column geometric comparison frame centered in the middle third, leave clean empty space for text overlay, flat 2D print aesthetic, no neon, no 3D.
 ```
 
 ---
 
-## Plan 07 (`00:36 – 00:44`) — `carte_zone`
+## Plan 07 (`00:36 – 00:45.5`) — `carte_zone`
 - **Phrase repère** : *« À l’UFC 220, la décision payait 6,00, soit 16,7 % implicite. Miocic survit au premier round, place 6 takedowns et gagne 50-44. »*
 - **Rôle visuel** : Rupture noir mat `#0B0B0D` centrée sur Boston (lieu de l'UFC 220) et le contrôle géométrique des 5 rounds.
 - **Prompt prêt à l'emploi** :
@@ -76,7 +76,7 @@ Minimalist vector map poster, 9:16 vertical, solid matte black background (#0B0B
 
 ---
 
-## Plan 08 (`00:44 – 00:51`) — `silhouette`
+## Plan 08 (`00:45.5 – 00:49.5`) — `silhouette`
 - **Phrase repère** : *« 100 € sur les juges rapportaient 600 €. »*
 - **Rôle visuel** : Retour brutal au rouge carmin `#C8161D` — victoire froide du champion outsider.
 - **Prompt prêt à l'emploi** :
@@ -86,10 +86,10 @@ Minimalist editorial poster, 9:16 vertical, solid deep crimson red background (#
 
 ---
 
-## Plan 09 (`00:51 – 00:58`) — `tampon_date`
+## Plan 09 (`00:49.5 – 00:58`) — `tampon_date`
 - **Phrase repère** : *« Le public paie toujours pour le frisson du premier round. Données et grilles d’analyse sur Destiny, lien en bio. »*
-- **Rôle visuel** : Cartouche éditorial final pour l'identité Destiny et le lien en bio.
+- **Rôle visuel** : Cartouche éditorial final épuré pour l'identité Destiny et le lien en bio.
 - **Prompt prêt à l'emploi** :
 ```text
-Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal crisp black horizontal divider rules and stark geometric stamp frame centered in the middle third, leave clean empty space for text overlay, flat 2D print aesthetic, no neon, no 3D.
+Brutalist graphic poster background, 9:16 vertical, solid deep crimson red (#C8161D) with subtle distressed micro-grain, minimal heavy black top-and-bottom rule bars framing a stark centered geometric seal outline in the middle third, leave clean empty space for text overlay, flat 2D print aesthetic, no neon, no 3D.
 ```
